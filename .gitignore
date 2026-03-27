@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Environment
+
+# Google credentials
+credentials.json
+
+# Output data
+data/output/*.csv
+data/output/*.xlsx
+
+# Logs
+logs/*.log
+logs/*.log.*
+
+# IDE
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+config.bat
+node_modules
